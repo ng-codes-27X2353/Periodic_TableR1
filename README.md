@@ -7,8 +7,6 @@
   [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)]()
   [![Maintained](https://img.shields.io/badge/Maintained%3F-yes-success.svg?style=for-the-badge)]()
 
-  <!-- TIP: Take a screenshot of your app and upload it to the repo, then change the link below to display it here! -->
-  <!-- <img src="screenshot.png" alt="App Screenshot" width="80%" style="border-radius: 10px; margin-top: 20px;" /> -->
 
 </div>
 
@@ -31,7 +29,7 @@ This project is a comprehensive desktop application designed to make exploring t
 
 This application is bundled into a single, standalone `.exe` file. You do not need to install Java or any development tools to run it!
 
-1. Go to the **[Releases](#)** tab on the right side of this page.
+1. Go to the **[Releases](https://github.com/ng-codes-27X2353/Periodic_TableR1/releases)** tab on the right side of this page.
 2. Download the `PeriodicTable.exe` file.
 3. Double-click the downloaded `.exe` file to launch the application.
 
